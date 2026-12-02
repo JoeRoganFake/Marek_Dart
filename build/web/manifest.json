@@ -1,0 +1,9 @@
+{
+  "name": "Linear Systems Solver",
+  "short_name": "Solver",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F5F7F7",
+  "theme_color": "#176B69",
+  "description": "Exact linear systems solver"
+}
